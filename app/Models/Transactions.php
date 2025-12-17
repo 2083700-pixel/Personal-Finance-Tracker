@@ -1,0 +1,20 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Transactions extends Model
+{
+    protected $table = 'transactions';
+    protected $primaryKey = 'transaction_id';
+    public $timestamps = false;
+
+    protected $fillable = [
+        'type',
+        'amount',
+        'category',
+        'description',
+        'date'
+    ];
+}
